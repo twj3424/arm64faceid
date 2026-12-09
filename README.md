@@ -18,7 +18,7 @@ Windows 11 Build 26300
 架构
 ARM64
 
-理论上其他 Windows on ARM 设备也可以使用，但没有实测。如果你在自己的设备上跑通了，欢迎提 Issue 告诉我机型和系统版本。
+理论上其他 Windows on ARM 设备也可以使用，但没有实测，理论上刷了Windows的安卓手机都可以使用
 安装到本仓库的 Releases 页面下载 人脸解锁面板.zip
 解压到任意目录（建议放在 D:\ 或 C:\Tools\，路径中不要有中文或空格）
 双击 启动面板.bat 打开控制面板
@@ -43,25 +43,3 @@ ARM64
 隐私说明
 所有计算都在本机完成，不联网、不上传
 人脸特征保存在本机，卸载时删除程序目录即可彻底清除
-
-反馈
-遇到问题请提 Issue，并附上：机型、系统版本、以及控制面板里的日志内容。
-
-English
-ARM64FaceID adds face unlock to Windows-on-ARM devices that ship without an infrared camera, so the built-in Windows Hello face option stays unavailable.
-It captures a frame from the regular webcam, extracts facial features and compares them against a locally stored template — no cloud, no network.
-Features
-Face unlock on lock screen / wake
-A single control panel for on/off, auto-unlock and sensitivity
-Fully local processing — nothing leaves your machine
-Native ARM64 build, no emulation layer
-Verified on: Huawei MateBook E 2019 (Snapdragon 850), Windows 11 Build 26300.
-Install
-Download 人脸解锁面板.zip from the Releases page
-Extract it to a path without spaces or non-ASCII characters
-Run FaceCP.exe, enrol your face, then enable the switch
-Limitations
-Accuracy drops in low light or backlight
-A regular webcam can be spoofed by a photo or video — do not rely on it for high-security scenarios
-Major Windows updates may require re-enrolling your face
-Privacy: everything runs on-device. Delete the program folder to remove all stored data.
